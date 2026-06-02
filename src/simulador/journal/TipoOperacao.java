@@ -1,0 +1,12 @@
+package simulador.journal;
+
+public enum TipoOperacao {
+    CRIAR_ARQUIVO,
+    APAGAR_ARQUIVO,
+    RENOMEAR_ARQUIVO,
+    COPIAR_ARQUIVO,
+    ESCREVER_ARQUIVO,
+    CRIAR_DIRETORIO,
+    APAGAR_DIRETORIO,
+    RENOMEAR_DIRETORIO
+}
